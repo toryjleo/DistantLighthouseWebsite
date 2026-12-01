@@ -14,7 +14,7 @@ export default function Contact() {
       message || 'No project details provided.',
     ]
     const mailto = [
-      'mailto:toryjleo@distantlighthouse.com',
+      'mailto:contact@distantlighthouse.com',
       `?subject=${encodeURIComponent('Consultation request')}`,
       `&body=${encodeURIComponent(bodyLines.join('\n'))}`,
     ].join('')
@@ -42,10 +42,9 @@ export default function Contact() {
               approach.
             </p>
             <div className="space-y-2 text-sm text-white/70">
-              <p>toryjleo@distantlighthouse.com</p>
-              <p>(207) 509-8613</p>
+              <p>contact@distantlighthouse.com</p>
               <a
-                href="mailto:toryjleo@distantlighthouse.com"
+                href="mailto:contact@distantlighthouse.com"
                 className="inline-flex items-center justify-center rounded-full border border-white/20 px-6 py-3 text-xs uppercase tracking-[0.3em] text-white transition hover:border-white/60"
               >
                 Start the conversation
