@@ -8,7 +8,7 @@ summary: "Since everyone asks me for my recipe, here it is!"
 <ul>
   <li>Flour</li>
   <li>350 g of water (95 degrees Fahrenheit)</li>
-  <li>500 g of bread flower</li>
+  <li>500 g of bread flour</li>
   <li>Pinch of yeast</li>
   <li>12 g salt</li>
   <li>2 tbsp olive oil</li>
